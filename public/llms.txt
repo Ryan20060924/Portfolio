@@ -1,0 +1,31 @@
+# Ryan Joshi — Portfolio
+
+## Identity
+Ryan Joshi is a full-stack developer, UI/UX designer, and technology enthusiast interested in product-oriented development. His work and learning explore the intersection of software, design, and useful digital products.
+
+## Interests
+- Full-stack and frontend development
+- UI/UX and interaction design
+- Product thinking and problem solving
+- Generative AI and AI integrations
+- Cloud computing
+- Data analytics and business intelligence
+- Technology education and clear communication
+
+## Selected projects
+- FakeShield: a fake-review detection application using review-pattern analysis and a visual dashboard. Repository: https://github.com/Ryan20060924/fakeshield
+- Wordbench: an AI writing and productivity toolset with a separate server-side API layer. Repository: https://github.com/Ryan20060924/wordbench
+- FinTrack: a personal finance tracker for income, expenses, budgets, savings goals, and analytics. Repository: https://github.com/Ryan20060924/loan-simulator/tree/master/finance-tracker
+- Loan EMI & Credit Score Simulator: an educational financial simulation with EMI and amortization tools. Its credit-score feature is not an official credit bureau score. Repository: https://github.com/Ryan20060924/loan-simulator/tree/master/Loan%20EMI%20and%20Credit%20Score%20Simulator
+
+## Learning
+Completed the AICTE | IBM SkillsBuild Gen AI & Cloud Computing Internship | BharatCares program on June 25, 2026. Additional credentials include Oracle Cloud Infrastructure Foundations, IBM SkillsBuild Generative AI, Google Cloud / SkillUp Generative AI Studio, Infosys AI and data modeling courses, Microsoft Learn Power BI analytics, and Outskill Generative AI Mastermind.
+
+## Links
+- Portfolio: /
+- GitHub: https://github.com/Ryan20060924
+- LinkedIn: https://www.linkedin.com/in/ryan-joshi-19b752321/
+- Instagram: https://www.instagram.com/ryanjoshi01/
+- Contact: https://www.linkedin.com/in/ryan-joshi-19b752321/
+
+Education and formal employment history have not been supplied for this portfolio.
